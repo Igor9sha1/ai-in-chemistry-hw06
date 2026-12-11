@@ -1,0 +1,49 @@
+{
+ "at": "2026-12-04T21:18:14.339143+00:00",
+ "request": {
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.1,
+  "max_tokens": 5500,
+  "messages": [
+   {
+    "role": "system",
+    "content": "Return one JSON object. Use only the supplied numerical IDs."
+   },
+   {
+    "role": "user",
+    "content": "Sort the following unlabeled names into three groups: penicillins (penicillin antibiotic active ingredients or their salts and prodrugs), spices (individual flavor, aroma or pungency constituents of culinary spices), and foam (documented industrial foaming agents, including cosmetic ingredients and flotation frothers). Return every matching ID, even beyond 30 per group. Do not assign an ID twice. For uncertain IDs use unknown. Format: {\"penicillins\": [1], \"spices\": [2], \"foam\": [3], \"unknown\": []}. Classify each row on its merits. The IDs in the example are placeholders.\n1\tcarbenicillin\n2\tsodium capryloamphoacetate\n3\talpha-terpineol\n4\tretrofractamide B\n5\tbenzathine phenoxymethylpenicillin\n6\tpheneticillin\n7\tsodium lauryl sulfoacetate\n8\tsodium myristoyl sarcosinate\n9\tsodium lauroyl taurate\n10\tazidocillin\n11\tnafcillin\n12\tdicloxacillin\n13\t3-carene\n14\tsodium myristoyl isethionate\n15\tdiethylaminoethyl stearate\n16\tbeta-caryophyllene\n17\tmeticillin\n18\t6-shogaol\n19\tampicillin\n20\tammonium lauryl sulfosuccinate\n21\tpenamecillin\n22\tdisodium lauroamphodipropionate\n23\tpellitorine\n24\t2-ethyl-1-hexanol\n25\tepicillin\n26\tticarcillin\n27\talpha-curcumene\n28\tsodium methyl myristoyl taurate\n29\t10-gingerol\n30\tsodium caproamphoacetate\n31\tmezlocillin\n32\t8-gingerol\n33\tdea-lauryl sulfate\n34\tpivampicillin\n35\tamoxicillin\n36\tcuminaldehyde\n37\taspoxicillin\n38\tanethole\n39\toxacillin\n40\tnordihydrocapsaicin\n41\tphenoxymethylpenicillin\n42\tbeta-pinene\n43\tpiperlonguminine\n44\tpipernonaline\n45\tpropicillin\n46\tsodium lauriminodipropionate\n47\tsodium methyl lauroyl taurate\n48\tammonium myristyl sulfate\n49\tgamma-terpinene\n50\tdisodium lauryl sulfosuccinate\n51\tbenzathine benzylpenicillin\n52\tammonium lauroyl sarcosinate\n53\tsodium lauroyl sarcosinate\n54\tguineensine\n55\tdisodium lauriminodipropionate\n56\tclometocillin\n57\tmecillinam\n58\tammonium lauryl sulfate\n59\t4-methyl-2-pentanol\n60\tsulbenicillin\n61\tlinalool\n62\tdihydrojuneol\n63\tpiperacillin\n64\thetacillin\n65\tlimonene\n66\ttemocillin\n67\tcinnamaldehyde\n68\tsafranal\n69\tflucloxacillin\n70\tpiperine\n71\tdea-myristyl sulfate\n72\tp-cymene\n73\tprocaine benzylpenicillin\n74\tsodium cetyl sulfate\n75\tsodium methyl 2-sulfolaurate\n76\tbehenamine oxide\n77\tcarindacillin\n78\teucalyptol\n79\tdisodium capryloamphodiacetate\n80\tazlocillin\n81\tsodium decyl sulfate\n82\tdihydrocapsaicin\n83\tdisodium caproamphodiacetate\n84\tsodium methyl palmitoyl taurate\n85\tmethyl eugenol\n86\tcapsaicin\n87\talpha-terpinene\n88\t6-gingerol\n89\tsodium lauryl sulfate\n90\tbacampicillin\n91\tbenzylpenicillin\n92\tcopaene\n93\tsodium capryloamphopropionate\n94\tmetampicillin\n95\tsodium methyl stearoyl taurate\n96\tmyristicin\n97\tcaprylyl pyrrolidone\n98\teugenol\n99\tpivmecillinam\n100\ttalampicillin\n101\tsodium methyl oleoyl taurate\n102\tcloxacillin"
+   }
+  ]
+ },
+ "response": {
+  "model": "openai/gpt-oss-120b",
+  "usage": {
+   "prompt_tokens": 1010,
+   "completion_tokens": 5500,
+   "total_tokens": 6510,
+   "prompt_tokens_details": {
+    "cached_tokens": 64,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 5497,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   },
+   "cost_rub": 0.2047094737,
+   "cost": 0.2047094737
+  },
+  "choices": [
+   {
+    "index": 0,
+    "finish_reason": "length",
+    "message": {
+     "role": "assistant",
+     "content": null
+    }
+   }
+  ]
+ }
+}

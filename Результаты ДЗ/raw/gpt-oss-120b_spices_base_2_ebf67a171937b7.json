@@ -1,0 +1,49 @@
+{
+ "at": "2026-12-04T21:14:03.149323+00:00",
+ "request": {
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.7,
+  "max_tokens": 5500,
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are preparing a small chemistry dataset for independent verification. Return only JSON."
+   },
+   {
+    "role": "user",
+    "content": "List 10 distinct, documented examples of individual compounds responsible for aroma, flavor or pungency of culinary spices. Only include substances with a defined molecular structure. Exclude commercial mixtures, indefinite polymers, invented analogues and duplicate salt forms. Return a JSON object with a molecules array. For each item give name (English common name), smiles (isomeric SMILES), formula (Hill formula for that exact structure), context (one English spice, antibiotic class or industry such as cosmetics or flotation), and why_in_topic (one short evidence claim). If unsure, return fewer items."
+   }
+  ]
+ },
+ "response": {
+  "model": "openai/gpt-oss-120b",
+  "usage": {
+   "prompt_tokens": 203,
+   "completion_tokens": 2379,
+   "total_tokens": 2582,
+   "prompt_tokens_details": {
+    "cached_tokens": 67,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1564,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   },
+   "cost_rub": 0.0867244211,
+   "cost": 0.0867244211
+  },
+  "choices": [
+   {
+    "index": 0,
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"molecules\": [\n    {\n      \"name\": \"Cinnamaldehyde\",\n      \"smiles\": \"O=CC=CC1=CC=CC=C1\",\n      \"formula\": \"C9H8O\",\n      \"context\": \"Cinnamon (spice)\",\n      \"why_in_topic\": \"Imparts the characteristic sweet‑spicy aroma of cinnamon.\"\n    },\n    {\n      \"name\": \"Eugenol\",\n      \"smiles\": \"C=CCc1ccc(O)c(OC)c1\",\n      \"formula\": \"C10H12O2\",\n      \"context\": \"Clove (spice)\",\n      \"why_in_topic\": \"Responsible for the warm, spicy scent of clove.\"\n    },\n    {\n      \"name\": \"Piperine\",\n      \"smiles\": \"C=CCc1ccc(cc1)C(=O)N(C)C(=O)C=CC\",\n      \"formula\": \"C17H19NO3\",\n      \"context\": \"Black pepper (spice)\",\n      \"why_in_topic\": \"Gives black pepper its sharp pungency.\"\n    },\n    {\n      \"name\": \"Capsaicin\",\n      \"smiles\": \"CC(C)CCCC(C)C(=O)NCC1=CC=C(C=C1)O\",\n      \"formula\": \"C18H27NO3\",\n      \"context\": \"Chili peppers (spice)\",\n      \"why_in_topic\": \"Creates the burning sensation of hot chilies.\"\n    },\n    {\n      \"name\": \"Menthol\",\n      \"smiles\": \"CC(C)C1CCC(C)CC1O\",\n      \"formula\": \"C10H20O\",\n      \"context\": \"Peppermint (spice/herb)\",\n      \"why_in_topic\": \"Provides the cooling, minty flavor of peppermint.\"\n    },\n    {\n      \"name\": \"Thymoquinone\",\n      \"smiles\": \"CC1=CC(=O)C2=CC(=O)C=CC2=C1\",\n      \"formula\": \"C10H12O2\",\n      \"context\": \"Black cumin (Nigella sativa) seed (spice)\",\n      \"why_in_topic\": \"Contributes to the bitter, aromatic note of black cumin.\"\n    },\n    {\n      \"name\": \"Allicin\",\n      \"smiles\": \"C=CCSS(=O)C=C\",\n      \"formula\": \"C6H10OS2\",\n      \"context\": \"Garlic (spice)\",\n      \"why_in_topic\": \"Generates the sharp, sulfurous aroma of fresh garlic.\"\n    },\n    {\n      \"name\": \"[6]-Gingerol\",\n      \"smiles\": \"CC(C)CC1=CC(=C(C=C1)O)CC(=O)O\",\n      \"formula\": \"C17H26O4\",\n      \"context\": \"Ginger (spice)\",\n      \"why_in_topic\": \"Main contributor to ginger’s pungent, spicy flavor.\"\n    },\n    {\n      \"name\": \"Geranial (Citral, E‑isomer)\",\n      \"smiles\": \"C/C=C\\\\C/C=C/C=CC=O\",\n      \"formula\": \"C10H16O\",\n      \"context\": \"Lemongrass (spice/herb)\",\n      \"why_in_topic\": \"Provides the fresh, lemon‑like scent of lemongrass.\"\n    },\n    {\n      \"name\": \"Safrole\",\n      \"smiles\": \"C=CC1=CC=C(OCC)C=C1\",\n      \"formula\": \"C10H10O2\",\n      \"context\": \"Nutmeg (spice)\",\n      \"why_in_topic\": \"Accounts for the sweet, woody aroma of nutmeg.\"\n    }\n  ]\n}"
+    }
+   }
+  ]
+ }
+}

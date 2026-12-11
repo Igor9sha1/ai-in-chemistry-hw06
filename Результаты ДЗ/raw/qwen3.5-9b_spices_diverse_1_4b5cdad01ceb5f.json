@@ -1,0 +1,49 @@
+{
+ "at": "2026-12-04T21:16:02.720080+00:00",
+ "request": {
+  "model": "qwen/qwen3.5-9b",
+  "temperature": 0.7,
+  "max_tokens": 5500,
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are preparing a small chemistry dataset for independent verification. Return only JSON."
+   },
+   {
+    "role": "user",
+    "content": "List 10 distinct, documented examples of individual compounds responsible for aroma, flavor or pungency of culinary spices. Only include substances with a defined molecular structure. Exclude commercial mixtures, indefinite polymers, invented analogues and duplicate salt forms. Return a JSON object with a molecules array. For each item give name (English common name), smiles (isomeric SMILES), formula (Hill formula for that exact structure), context (one English spice, antibiotic class or industry such as cosmetics or flotation), and why_in_topic (one short evidence claim). If unsure, return fewer items. Spread the examples across as many different culinary spices as possible."
+   }
+  ]
+ },
+ "response": {
+  "model": "qwen/qwen3.5-9b",
+  "usage": {
+   "prompt_tokens": 163,
+   "completion_tokens": 879,
+   "total_tokens": 1042,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   },
+   "cost_rub": 0.0207357895,
+   "cost": 0.0207357895
+  },
+  "choices": [
+   {
+    "index": 0,
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"molecules\": [\n    {\n      \"name\": \"Eugenol\",\n      \"smiles\": \"COc1cc(cc1C=C/C)O\",\n      \"formula\": \"C10H12O2\",\n      \"context\": \"Clove\",\n      \"why_in_topic\": \"Primary constituent providing the characteristic spicy, clove-like aroma.\"\n    },\n    {\n      \"name\": \"Capsaicin\",\n      \"smiles\": \"CCCC(=O)OC1=CC=C(C=C1)NC(=O)CC(C)(C)C\",\n      \"formula\": \"C18H27NO3\",\n      \"context\": \"Chili pepper\",\n      \"why_in_topic\": \"Responsible for the pungent heat sensation in peppers.\"\n    },\n    {\n      \"name\": \"Vanillin\",\n      \"smiles\": \"CC(=O)c1ccc(O)c(O)c1\",\n      \"formula\": \"C8H8O3\",\n      \"context\": \"Vanilla bean\",\n      \"why_in_topic\": \"The dominant aromatic compound defining vanilla flavor.\"\n    },\n    {\n      \"name\": \"Methyl salicylate\",\n      \"smiles\": \"CC(=O)OC1=CC=CC=C1O\",\n      \"formula\": \"C8H8O3\",\n      \"context\": \"Wintergreen\",\n      \"why_in_topic\": \"Provides the distinct minty, wintergreen odor and flavor.\"\n    },\n    {\n      \"name\": \"Allicin\",\n      \"smiles\": \"CSC(CC)=CSC=C=S\",\n      \"formula\": \"C6H10OS2\",\n      \"context\": \"Garlic\",\n      \"why_in_topic\": \"Forms upon crushing garlic to produce its sharp, sulfurous pungency.\"\n    },\n    {\n      \"name\": \"Curcumin\",\n      \"smiles\": \"CC(=O)C1=C(C(=C(C=C1)C(=O)C)C)C(=O)C\",\n      \"formula\": \"C21H20O6\",\n      \"context\": \"Turmeric\",\n      \"why_in_topic\": \"Major curcuminoid responsible for turmeric's yellow color and earthy taste.\"\n    },\n    {\n      \"name\": \"Thymol\",\n      \"smiles\": \"CC(=C1C=CC=C1O)C(=O)C\",\n      \"formula\": \"C10H14O2\",\n      \"context\": \"Thyme\",\n      \"why_in_topic\": \"Key phenolic compound contributing to thyme's medicinal aroma.\"\n    },\n    {\n      \"name\": \"Citral\",\n      \"smiles\": \"CC(=CC=CC=CC(=O)[C@H](C)C)C\",\n      \"formula\": \"C10H16O\",\n      \"context\": \"Lemongrass\",\n      \"why_in_topic\": \"Mixture of isomers (geranial/neral) giving lemongrass its citrus scent.\"\n    },\n    {\n      \"name\": \"Safrole\",\n      \"smiles\": \"CC1=CC=C(C=C1)OC2=CC=CC=C2C\",\n      \"formula\": \"C10H10O2\",\n      \"context\": \"Sassafras\",\n      \"why_in_topic\": \"Principal oil component providing the root beer/sassafras flavor.\"\n    },\n    {\n      \"name\": \"Isothiocyanates (e.g., Allyl isothiocyanate)\",\n      \"smiles\": \"C=CCN=C=S\",\n      \"formula\": \"C3H3NS\",\n      \"context\": \"Mustard seed\",\n      \"why_in_topic\": \"Volatile compound causing the intense burning sensation in mustard.\"\n    }\n  ]\n}"
+    }
+   }
+  ]
+ }
+}

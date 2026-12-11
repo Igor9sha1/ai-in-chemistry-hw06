@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-04T21:20:14.284652+00:00",
+ "request": {
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.1,
+  "reasoning_effort": "low",
+  "max_tokens": 3200,
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer briefly in JSON."
+   },
+   {
+    "role": "user",
+    "content": "Assign each ID to one category: P = penicillin antibiotic, salt or prodrug; S = aroma/flavor/pungent compound of culinary spices; F = commercial cosmetic foaming agent or flotation frother. Use U for unknown. Return one JSON object mapping each numeric ID (as a string) to one letter, e.g. {\"123\":\"S\"}. Names:\n27 alpha-curcumene\n28 sodium methyl myristoyl taurate\n29 10-gingerol\n30 sodium caproamphoacetate\n31 mezlocillin\n32 8-gingerol\n33 dea-lauryl sulfate\n34 pivampicillin\n35 amoxicillin\n36 cuminaldehyde\n37 aspoxicillin\n38 anethole\n39 oxacillin\n40 nordihydrocapsaicin\n41 phenoxymethylpenicillin\n42 beta-pinene\n43 piperlonguminine\n44 pipernonaline\n45 propicillin\n46 sodium lauriminodipropionate\n47 sodium methyl lauroyl taurate\n48 ammonium myristyl sulfate\n49 gamma-terpinene\n50 disodium lauryl sulfosuccinate\n51 benzathine benzylpenicillin\n52 ammonium lauroyl sarcosinate"
+   }
+  ]
+ },
+ "response": {
+  "model": "openai/gpt-oss-120b",
+  "usage": {
+   "prompt_tokens": 342,
+   "completion_tokens": 600,
+   "total_tokens": 942,
+   "prompt_tokens_details": {
+    "cached_tokens": 64,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   },
+   "cost_rub": 0.0241376842,
+   "cost": 0.0241376842
+  },
+  "choices": [
+   {
+    "index": 0,
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"27\":\"S\",\n  \"28\":\"F\",\n  \"29\":\"S\",\n  \"30\":\"F\",\n  \"31\":\"P\",\n  \"32\":\"S\",\n  \"33\":\"F\",\n  \"34\":\"P\",\n  \"35\":\"P\",\n  \"36\":\"S\",\n  \"37\":\"P\",\n  \"38\":\"S\",\n  \"39\":\"P\",\n  \"40\":\"S\",\n  \"41\":\"P\",\n  \"42\":\"S\",\n  \"43\":\"S\",\n  \"44\":\"S\",\n  \"45\":\"P\",\n  \"46\":\"F\",\n  \"47\":\"F\",\n  \"48\":\"F\",\n  \"49\":\"S\",\n  \"50\":\"F\",\n  \"51\":\"P\",\n  \"52\":\"F\"\n}"
+    }
+   }
+  ]
+ }
+}

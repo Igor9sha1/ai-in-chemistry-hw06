@@ -1,0 +1,26 @@
+[
+ {
+  "temperature": "0.0",
+  "name": "Penicillin G",
+  "smiles": "CC1=C(C(=O)Nc2ccc(C(=O)O)cc2)CSC(=O)O1",
+  "formula_ok": false
+ },
+ {
+  "temperature": "0.0",
+  "name": "Amoxicillin",
+  "smiles": "COc1ccccc1C(SC(=O)c1ccccc1O)C(=O)Nc1ccc(C(=O)O)cc1",
+  "formula_ok": false
+ },
+ {
+  "temperature": "0.9",
+  "name": "Penicillin G",
+  "smiles": "CC1=C(C#N)CSC(=O)N1C(=O)[C@@H]1NC(=O)OC1C(=O)O",
+  "formula_ok": false
+ },
+ {
+  "temperature": "0.9",
+  "name": "Amoxicillin",
+  "smiles": "COc1ccccc1NC(=O)[C@@H](C[C@@H](O)C(=O)O)C(N)=O",
+  "formula_ok": false
+ }
+]

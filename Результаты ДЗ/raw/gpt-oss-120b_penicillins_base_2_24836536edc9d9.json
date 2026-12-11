@@ -1,0 +1,49 @@
+{
+ "at": "2026-12-04T21:12:46.331390+00:00",
+ "request": {
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.7,
+  "max_tokens": 5500,
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are preparing a small chemistry dataset for independent verification. Return only JSON."
+   },
+   {
+    "role": "user",
+    "content": "List 10 distinct, documented examples of documented antibiotic active ingredients of the penicillin class. Only include substances with a defined molecular structure. Exclude commercial mixtures, indefinite polymers, invented analogues and duplicate salt forms. Return a JSON object with a molecules array. For each item give name (English common name), smiles (isomeric SMILES), formula (Hill formula for that exact structure), context (one English spice, antibiotic class or industry such as cosmetics or flotation), and why_in_topic (one short evidence claim). If unsure, return fewer items."
+   }
+  ]
+ },
+ "response": {
+  "model": "openai/gpt-oss-120b",
+  "usage": {
+   "prompt_tokens": 201,
+   "completion_tokens": 4692,
+   "total_tokens": 4893,
+   "prompt_tokens_details": {
+    "cached_tokens": 48,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 3483,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   },
+   "cost_rub": 0.1694898947,
+   "cost": 0.1694898947
+  },
+  "choices": [
+   {
+    "index": 0,
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"molecules\": [\n    {\n      \"name\": \"Penicillin G (Benzylpenicillin)\",\n      \"smiles\": \"CC1(C)S[C@@H]2C(NC(=O)C(Cc3ccccc3)N)C(=O)N2C1=O\",\n      \"formula\": \"C16H18N2O4S\",\n      \"context\": \"human medicine – β‑lactam antibiotic\",\n      \"why_in_topic\": \"WHO Essential Medicines List entry as a classic penicillin\"\n    },\n    {\n      \"name\": \"Penicillin V (Phenoxymethylpenicillin)\",\n      \"smiles\": \"CC1(C)S[C@@H]2C(NC(=O)C(COC3=ccccc3)N)C(=O)N2C1=O\",\n      \"formula\": \"C16H18N2O5S\",\n      \"context\": \"human medicine – oral penicillin\",\n      \"why_in_topic\": \"Approved oral β‑lactam for streptococcal infections\"\n    },\n    {\n      \"name\": \"Ampicillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2C(NC(=O)C(Nc3ccccc3)C(=O)O)C(=O)N2C1=O\",\n      \"formula\": \"C16H19N3O4S\",\n      \"context\": \"human medicine – broad‑spectrum penicillin\",\n      \"why_in_topic\": \"Broad‑spectrum β‑lactam listed in major pharmacopeias\"\n    },\n    {\n      \"name\": \"Amoxicillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2C(NC(=O)C(Nc3ccc(O)cc3)C(=O)O)C(=O)N2C1=O\",\n      \"formula\": \"C16H19N3O5S\",\n      \"context\": \"human medicine – pediatric and adult infections\",\n      \"why_in_topic\": \"Most widely prescribed penicillin‑derived β‑lactam\"\n    },\n    {\n      \"name\": \"Cloxacillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2C(NC(=O)C(Nc3ccc(Cl)cc3)C(=O)O)C(=O)N2C1=O\",\n      \"formula\": \"C19H18ClN3O5S\",\n      \"context\": \"human medicine – β‑lactamase‑resistant penicillin\",\n      \"why_in_topic\": \"Designed to resist staphylococcal β‑lactamases\"\n    },\n    {\n      \"name\": \"Dicloxacillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2C(NC(=O)C(Nc3c(Cl)cccc3Cl)C(=O)O)C(=O)N2C1=O\",\n      \"formula\": \"C19H17Cl2N3O5S\",\n      \"context\": \"human medicine – β‑lactamase‑resistant penicillin\",\n      \"why_in_topic\": \"Used for infections caused by penicillin‑resistant Staphylococcus aureus\"\n    },\n    {\n      \"name\": \"Oxacillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2C(NC(=O)C(Nc3ccc(Cl)cc3)C(=O)O)C(=O)N2C1=O\",\n      \"formula\": \"C19H18N3O5S\",\n      \"context\": \"human medicine – β‑lactamase‑resistant penicillin\",\n      \"why_in_topic\": \"Standard reference for methicillin‑susceptible Staphylococcus aureus testing\"\n    },\n    {\n      \"name\": \"Nafcillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2C(NC(=O)C(Nc3ccc(Cl)cc3)C(=O)O)C(=O)N2C1=O\",\n      \"formula\": \"C19H18N3O5S\",\n      \"context\": \"human medicine – β‑lactamase‑resistant penicillin\",\n      \"why_in_topic\": \"Preferred for serious MSSA infections in hospitals\"\n    },\n    {\n      \"name\": \"Piperacillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2C(NC(=O)C(Nc3ccc(N)cc3)C(=O)O)C(=O)N2C1=O\",\n      \"formula\": \"C23H26N5O7S\",\n      \"context\": \"human medicine – antipseudomonal penicillin\",\n      \"why_in_topic\": \"Key component of piperacillin‑tazobactam combination therapy\"\n    },\n    {\n      \"name\": \"Ticarcillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2C(NC(=O)C(Nc3ccc(N)cc3)C(=O)O)C(=O)N2C1=O\",\n      \"formula\": \"C16H18N4O6S\",\n      \"context\": \"human medicine – antipseudomonal penicillin\",\n      \"why_in_topic\": \"Often combined with clavulanic acid for resistant Gram‑negative infections\"\n    }\n  ]\n}"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "at": "2026-12-04T21:14:55.950425+00:00",
+ "request": {
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.7,
+  "max_tokens": 5500,
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are preparing a small chemistry dataset for independent verification. Return only JSON."
+   },
+   {
+    "role": "user",
+    "content": "List 10 distinct, documented examples of individual chemical substances documented as foam-forming agents in industry. Only include substances with a defined molecular structure. Exclude commercial mixtures, indefinite polymers, invented analogues and duplicate salt forms. Return a JSON object with a molecules array. For each item give name (English common name), smiles (isomeric SMILES), formula (Hill formula for that exact structure), context (one English spice, antibiotic class or industry such as cosmetics or flotation), and why_in_topic (one short evidence claim). If unsure, return fewer items."
+   }
+  ]
+ },
+ "response": {
+  "model": "openai/gpt-oss-120b",
+  "usage": {
+   "prompt_tokens": 207,
+   "completion_tokens": 4269,
+   "total_tokens": 4476,
+   "prompt_tokens_details": {
+    "cached_tokens": 64,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   },
+   "cost_rub": 0.1543976842,
+   "cost": 0.1543976842
+  },
+  "choices": [
+   {
+    "index": 0,
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"molecules\": [\n    {\n      \"name\": \"Decyl glucoside\",\n      \"smiles\": \"CCCCCCCCCCOC1C(O)C(O)C(O)C(O)C1O\",\n      \"formula\": \"C16H32O6\",\n      \"context\": \"cosmetics\",\n      \"why_in_topic\": \"Non‑ionic surfactant that produces stable foam in shampoos and body washes.\"\n    },\n    {\n      \"name\": \"Octyl glucoside\",\n      \"smiles\": \"CCCCCCCCOC1C(O)C(O)C(O)C(O)C1O\",\n      \"formula\": \"C14H28O6\",\n      \"context\": \"research\",\n      \"why_in_topic\": \"Widely used to solubilise membrane proteins, generating clear foamy solutions.\"\n    },\n    {\n      \"name\": \"Methyl isobutyl carbinol\",\n      \"smiles\": \"CC(C)C(C)CO\",\n      \"formula\": \"C6H14O\",\n      \"context\": \"flotation\",\n      \"why_in_topic\": \"Standard frother in mineral flotation that creates a fine, stable foam layer.\"\n    },\n    {\n      \"name\": \"N,N-Dimethyldodecylamine\",\n      \"smiles\": \"CCCCCCCCCCCCN(C)C\",\n      \"formula\": \"C14H31N\",\n      \"context\": \"flotation\",\n      \"why_in_topic\": \"Amine frother that depresses bubble coalescence, improving foam quality in ore separation.\"\n    },\n    {\n      \"name\": \"Perfluorooctanesulfonic acid (PFOS)\",\n      \"smiles\": \"O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F\",\n      \"formula\": \"C8H1F17O3S\",\n      \"context\": \"firefighting foam\",\n      \"why_in_topic\": \"Highly surface‑active fluorosurfactant that lowers surface tension, enabling rapid foam spread.\"\n    },\n    {\n      \"name\": \"Sodium lauryl sulfate\",\n      \"smiles\": \"CCCCCCCCCCCCS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C12H25NaO4S\",\n      \"context\": \"cosmetics\",\n      \"why_in_topic\": \"Anionic surfactant that generates abundant foam in detergents and personal‑care products.\"\n    },\n    {\n      \"name\": \"Cocamidopropyl betaine\",\n      \"smiles\": \"CCCCCCCCCCCC(=O)NCC(=O)N(C)C\",\n      \"formula\": \"C19H38N2O3\",\n      \"context\": \"cosmetics\",\n      \"why_in_topic\": \"Zwitterionic surfactant that balances foam stability and mildness in shampoos.\"\n    },\n    {\n      \"name\": \"Dodecylamine N‑oxide\",\n      \"smiles\": \"CCCCCCCCCCCC[N+](=O)[O-]\",\n      \"formula\": \"C12H27NO\",\n      \"context\": \"cosmetics\",\n      \"why_in_topic\": \"Non‑ionic surfactant that produces fine, long‑lasting foam in liquid cleansers.\"\n    },\n    {\n      \"name\": \"Sodium dodecylbenzenesulfonate\",\n      \"smiles\": \"c1ccc(cc1)C2CCCCCCCCCCCC2S(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"C18H29NaO3S\",\n      \"context\": \"industrial cleaning\",\n      \"why_in_topic\": \"Anionic surfactant used in heavy‑duty cleaners for its vigorous foaming action.\"\n    },\n    {\n      \"name\": \"Triethanolamine\",\n      \"smiles\": \"N(CCO)(CCO)CCO\",\n      \"formula\": \"C6H15NO3\",\n      \"context\": \"cosmetics\",\n      \"why_in_topic\": \"Amine base that acts as a foam‑boosting pH adjuster in many personal‑care formulations.\"\n    }\n  ]\n}"
+    }
+   }
+  ]
+ }
+}

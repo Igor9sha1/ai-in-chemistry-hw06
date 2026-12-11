@@ -1,0 +1,49 @@
+{
+ "at": "2026-12-04T21:11:11.741345+00:00",
+ "request": {
+  "model": "qwen/qwen3.5-9b",
+  "temperature": 0.7,
+  "max_tokens": 5500,
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are preparing a small chemistry dataset for independent verification. Return only JSON."
+   },
+   {
+    "role": "user",
+    "content": "List 10 distinct, documented examples of documented antibiotic active ingredients of the penicillin class. Only include substances with a defined molecular structure. Exclude commercial mixtures, indefinite polymers, invented analogues and duplicate salt forms. Return a JSON object with a molecules array. For each item give name (English common name), smiles (isomeric SMILES), formula (Hill formula for that exact structure), context (one English spice, antibiotic class or industry such as cosmetics or flotation), and why_in_topic (one short evidence claim). If unsure, return fewer items."
+   }
+  ]
+ },
+ "response": {
+  "model": "qwen/qwen3.5-9b",
+  "usage": {
+   "prompt_tokens": 148,
+   "completion_tokens": 1366,
+   "total_tokens": 1514,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   },
+   "cost_rub": 0.0307831579,
+   "cost": 0.0307831579
+  },
+  "choices": [
+   {
+    "index": 0,
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"molecules\": [\n    {\n      \"name\": \"Penicillin G\",\n      \"smiles\": \"C[C@@H]1[C@H](OC(=O)[C@@H](N)C(=O)O)C2=C(C1NC(=O)OC3=CC=CC=C3)C=C2\",\n      \"formula\": \"C16H18N2O4S\",\n      \"context\": \"antibiotic class\",\n      \"why_in_topic\": \"Prototype natural penicillin antibiotic derived from Penicillium chrysogenum.\"\n    },\n    {\n      \"name\": \"Penicillin V\",\n      \"smiles\": \"C[C@@H]1[C@H](OC(=O)[C@@H](N)C(=O)O)C2=C(C1NC(=O)OC3=CC=CC=C3)C=C2\",\n      \"formula\": \"C16H18N2O5S\",\n      \"context\": \"antibiotic class\",\n      \"why_in_topic\": \"Phenoxymethylpenicillin, a stable oral penicillin variant with a phenoxyacetyl side chain.\"\n    },\n    {\n      \"name\": \"Ampicillin\",\n      \"smiles\": \"CC[C@H](N)[C@@H](C(=O)O)NC(=O)[C@H](C)NC(=O)C1=CC=C(O)C=C1\",\n      \"formula\": \"C16H19N3O5S\",\n      \"context\": \"antibiotic class\",\n      \"why_in_topic\": \"Aminopenicillin featuring an amino group on the side chain to broaden spectrum against Gram-negatives.\"\n    },\n    {\n      \"name\": \"Amoxicillin\",\n      \"smiles\": \"COc1ccc(cc1)[C@H](NC(=O)[C@H](C)NC(=O)[C@@H](N)CC(=O)O)C(=O)O\",\n      \"formula\": \"C16H19N3O5S\",\n      \"context\": \"antibiotic class\",\n      \"why_in_topic\": \"Aminopenicillin with a hydroxyl group on the phenyl ring, enhancing stability and absorption.\"\n    },\n    {\n      \"name\": \"Carbenicillin\",\n      \"smiles\": \"CN(CC(=O)O)[C@@H](C(=O)O)NC(=O)[C@H](C)NC(=O)C1=CC=C(C(=O)O)C=C1\",\n      \"formula\": \"C17H20N2O5S\",\n      \"context\": \"antibiotic class\",\n      \"why_in_topic\": \"Extended-spectrum penicillin designed specifically to target Pseudomonas aeruginosa.\"\n    },\n    {\n      \"name\": \"Ticarcillin\",\n      \"smiles\": \"CC[N+](=O)[O-].[O-][N+](=O)[O-].CC(N)C(=O)OC1=C(C=C(C=C1)NC(=O)C2=CC=C(O)C=C2)NC(=O)C(C)C(=O)O\",\n      \"formula\": \"C20H24N4O8S\",\n      \"context\": \"antibiotic class\",\n      \"why_in_topic\": \"Ureidopenicillin used primarily for serious infections caused by Pseudomonas species.\"\n    },\n    {\n      \"name\": \"Piperacillin\",\n      \"smiles\": \"CCN(CC)C(=O)[C@@H](NC(=O)[C@H](C)NC(=O)C1=CC=C(O)C=C1)C(=O)O\",\n      \"formula\": \"C23H27N5O7S\",\n      \"context\": \"antibiotic class\",\n      \"why_in_topic\": \"Broad-spectrum ureidopenicillin often combined with tazobactam for resistant organisms.\"\n    },\n    {\n      \"name\": \"Mecillinam\",\n      \"smiles\": \"NC(=O)[C@H](C(=O)O)[C@@H](NC(=O)[C@H](C)NC(=O)C1=CC=C(O)C=C1)CC(=O)O\",\n      \"formula\": \"C14H19N3O6S\",\n      \"context\": \"antibiotic class\",\n      \"why_in_topic\": \"Carboxypenicillin derivative effective against Enterobacteriaceae but not typically active against Staphylococci.\"\n    },\n    {\n      \"name\": \"Azlocillin\",\n      \"smiles\": \"CC[N+](=O)[O-].[O-][N+](=O)[O-].CC(N)C(=O)OC1=C(C=C(C=C1)NC(=O)C2=CC=C(O)C=C2)NC(=O)C(C)C(=O)O\",\n      \"formula\": \"C20H24N4O8S\",\n      \"context\": \"antibiotic class\",\n      \"why_in_topic\": \"Ureidopenicillin similar to ticarcillin, historically used for hospital-acquired infections.\"\n    },\n    {\n      \"name\": \"Cloxacillin\",\n      \"smiles\": \"Clc1ccc(cc1)[C@H](NC(=O)[C@H](C)NC(=O)[C@@H](N)CC(=O)O)C(=O)O\",\n      \"formula\": \"C19H20ClN3O5S\",\n      \"context\": \"antibiotic class\",\n      \"why_in_topic\": \"Isopenicillinase-resistant penicillin indicated for methicillin-sensitive Staphylococcus aureus.\"\n    }\n  ]\n}"
+    }
+   }
+  ]
+ }
+}

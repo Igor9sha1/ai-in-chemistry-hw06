@@ -1,0 +1,49 @@
+{
+ "at": "2026-12-04T21:30:47.360871+00:00",
+ "request": {
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.7,
+  "max_tokens": 5500,
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are preparing a small chemistry dataset for independent verification. Return only JSON."
+   },
+   {
+    "role": "user",
+    "content": "List 10 distinct, documented examples of individual chemical substances documented as foam-forming agents in industry. Only include substances with a defined molecular structure. Exclude commercial mixtures, indefinite polymers, invented analogues and duplicate salt forms. Return a JSON object with a molecules array. For each item give name (English common name), smiles (isomeric SMILES), formula (Hill formula for that exact structure), context (one English spice, antibiotic class or industry such as cosmetics or flotation), and why_in_topic (one short evidence claim). If unsure, return fewer items."
+   }
+  ]
+ },
+ "response": {
+  "model": "openai/gpt-oss-120b",
+  "usage": {
+   "prompt_tokens": 203,
+   "completion_tokens": 4568,
+   "total_tokens": 4771,
+   "prompt_tokens_details": {
+    "cached_tokens": 64,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 3722,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   },
+   "cost_rub": 0.1650675789,
+   "cost": 0.1650675789
+  },
+  "choices": [
+   {
+    "index": 0,
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"molecules\": [\n    {\n      \"name\": \"Sodium lauryl sulfate\",\n      \"smiles\": \"CCCCCCCCCCCCOS(=O)(=O)O[Na]\",\n      \"formula\": \"C12H25NaO4S\",\n      \"context\": \"cosmetics (shampoo)\",\n      \"why_in_topic\": \"Key anionic surfactant that generates abundant foam in shampoos.\"\n    },\n    {\n      \"name\": \"Sodium dodecylbenzenesulfonate\",\n      \"smiles\": \"CCCCCCCCCCCCc1ccc(cc1)S(=O)(=O)O[Na]\",\n      \"formula\": \"C18H29NaO3S\",\n      \"context\": \"detergent industry (industrial cleaning)\",\n      \"why_in_topic\": \"Widely used anionic surfactant that produces high foam in aqueous cleaners.\"\n    },\n    {\n      \"name\": \"Decyl glucoside\",\n      \"smiles\": \"CCCCCCCCCCOC1C(C(C(C(O1)O)O)O)O\",\n      \"formula\": \"C16H32O6\",\n      \"context\": \"personal care (skin cleansers)\",\n      \"why_in_topic\": \"Non‑ionic surfactant that creates mild, stable foam for facial cleansers.\"\n    },\n    {\n      \"name\": \"Pentane\",\n      \"smiles\": \"CCCCC\",\n      \"formula\": \"C5H12\",\n      \"context\": \"polyurethane foam manufacturing\",\n      \"why_in_topic\": \"Physical blowing agent that expands polyurethane into foam.\"\n    },\n    {\n      \"name\": \"Isobutane\",\n      \"smiles\": \"CC(C)C\",\n      \"formula\": \"C4H10\",\n      \"context\": \"polystyrene foam production\",\n      \"why_in_topic\": \"Low‑boiling blowing agent used to generate cellular polystyrene foam.\"\n    },\n    {\n      \"name\": \"Carbon dioxide\",\n      \"smiles\": \"O=C=O\",\n      \"formula\": \"CO2\",\n      \"context\": \"foam insulation (physical blowing agent)\",\n      \"why_in_topic\": \"Eco‑friendly physical blowing agent for polymer foams and insulating panels.\"\n    },\n    {\n      \"name\": \"Azodicarbonamide\",\n      \"smiles\": \"O=C(N)N=NC(=O)N\",\n      \"formula\": \"C2H4N4O2\",\n      \"context\": \"plastic foam production (chemical blowing agent)\",\n      \"why_in_topic\": \"Decomposes on heating to release gases that create foam in PVC and other plastics.\"\n    },\n    {\n      \"name\": \"1,1,1,3,3-Pentafluoropropane (HFC‑245fa)\",\n      \"smiles\": \"FC(F)(F)C(F)C\",\n      \"formula\": \"C3H3F5\",\n      \"context\": \"refrigerant foam insulation\",\n      \"why_in_topic\": \"Low‑toxicity fluorocarbon blowing agent employed in rigid foam insulation.\"\n    },\n    {\n      \"name\": \"Sodium cocoyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCC(=O)OCC(O)S(=O)(=O)O[Na]\",\n      \"formula\": \"C15H29NaO6S\",\n      \"context\": \"personal care (foaming cleanser)\",\n      \"why_in_topic\": \"Mild surfactant that yields rich, creamy foam in facial and body washes.\"\n    },\n    {\n      \"name\": \"Sodium lauryl sulfoacetate\",\n      \"smiles\": \"CCCCCCCCCCCCOCCS(=O)(=O)O[Na]\",\n      \"formula\": \"C14H29NaO3S\",\n      \"context\": \"detergent (laundry detergent)\",\n      \"why_in_topic\": \"Anionic surfactant known for high foam generation in liquid laundry formulations.\"\n    }\n  ]\n}"
+    }
+   }
+  ]
+ }
+}

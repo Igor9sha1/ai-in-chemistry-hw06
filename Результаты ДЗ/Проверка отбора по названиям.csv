@@ -1,0 +1,103 @@
+﻿id,name,topic,predicted,correct,cid,raw_file
+1,carbenicillin,penicillins,penicillins,True,20824,part_0_4cec53736da8bc.json
+2,sodium capryloamphoacetate,foam,foam,True,83074,part_0_4cec53736da8bc.json
+3,alpha-terpineol,spices,spices,True,17100,part_0_4cec53736da8bc.json
+4,retrofractamide B,spices,spices,True,5372162,part_0_4cec53736da8bc.json
+5,benzathine phenoxymethylpenicillin,penicillins,penicillins,True,68962891,part_0_4cec53736da8bc.json
+6,pheneticillin,penicillins,penicillins,True,272833,part_0_4cec53736da8bc.json
+7,sodium lauryl sulfoacetate,foam,foam,True,23668827,part_0_4cec53736da8bc.json
+8,sodium myristoyl sarcosinate,foam,foam,True,23687235,part_0_4cec53736da8bc.json
+9,sodium lauroyl taurate,foam,foam,True,23663552,part_0_4cec53736da8bc.json
+10,azidocillin,penicillins,penicillins,True,15574941,part_0_4cec53736da8bc.json
+11,nafcillin,penicillins,penicillins,True,8982,part_0_4cec53736da8bc.json
+12,dicloxacillin,penicillins,penicillins,True,18381,part_0_4cec53736da8bc.json
+13,3-carene,spices,spices,True,26049,part_0_4cec53736da8bc.json
+14,sodium myristoyl isethionate,foam,foam,True,73415784,part_0_4cec53736da8bc.json
+15,diethylaminoethyl stearate,foam,foam,True,18512,part_0_4cec53736da8bc.json
+16,beta-caryophyllene,spices,spices,True,5281515,part_0_4cec53736da8bc.json
+17,meticillin,penicillins,penicillins,True,6087,part_0_4cec53736da8bc.json
+18,6-shogaol,spices,spices,True,5281794,part_0_4cec53736da8bc.json
+19,ampicillin,penicillins,penicillins,True,6249,part_0_4cec53736da8bc.json
+20,ammonium lauryl sulfosuccinate,foam,foam,True,91864494,part_0_4cec53736da8bc.json
+21,penamecillin,penicillins,penicillins,True,10250769,part_0_4cec53736da8bc.json
+22,disodium lauroamphodipropionate,foam,foam,True,111817,part_0_4cec53736da8bc.json
+23,pellitorine,spices,spices,True,5318516,part_0_4cec53736da8bc.json
+24,2-ethyl-1-hexanol,foam,spices,False,7720,part_0_4cec53736da8bc.json
+25,epicillin,penicillins,penicillins,True,71392,part_0_4cec53736da8bc.json
+26,ticarcillin,penicillins,penicillins,True,36921,part_0_4cec53736da8bc.json
+27,alpha-curcumene,spices,spices,True,92139,part_26_94459e2118b4d9.json
+28,sodium methyl myristoyl taurate,foam,foam,True,23664339,part_26_94459e2118b4d9.json
+29,10-gingerol,spices,spices,True,168115,part_26_94459e2118b4d9.json
+30,sodium caproamphoacetate,foam,foam,True,84369,part_26_94459e2118b4d9.json
+31,mezlocillin,penicillins,penicillins,True,656511,part_26_94459e2118b4d9.json
+32,8-gingerol,spices,spices,True,168114,part_26_94459e2118b4d9.json
+33,dea-lauryl sulfate,foam,foam,True,8910,part_26_94459e2118b4d9.json
+34,pivampicillin,penicillins,penicillins,True,33478,part_26_94459e2118b4d9.json
+35,amoxicillin,penicillins,penicillins,True,33613,part_26_94459e2118b4d9.json
+36,cuminaldehyde,spices,spices,True,326,part_26_94459e2118b4d9.json
+37,aspoxicillin,penicillins,penicillins,True,71961,part_26_94459e2118b4d9.json
+38,anethole,spices,spices,True,637563,part_26_94459e2118b4d9.json
+39,oxacillin,penicillins,penicillins,True,6196,part_26_94459e2118b4d9.json
+40,nordihydrocapsaicin,spices,spices,True,168836,part_26_94459e2118b4d9.json
+41,phenoxymethylpenicillin,penicillins,penicillins,True,6869,part_26_94459e2118b4d9.json
+42,beta-pinene,spices,spices,True,14896,part_26_94459e2118b4d9.json
+43,piperlonguminine,spices,spices,True,5320621,part_26_94459e2118b4d9.json
+44,pipernonaline,spices,spices,True,9974595,part_26_94459e2118b4d9.json
+45,propicillin,penicillins,penicillins,True,92879,part_26_94459e2118b4d9.json
+46,sodium lauriminodipropionate,foam,foam,True,23675351,part_26_94459e2118b4d9.json
+47,sodium methyl lauroyl taurate,foam,foam,True,23700085,part_26_94459e2118b4d9.json
+48,ammonium myristyl sulfate,foam,foam,True,104149,part_26_94459e2118b4d9.json
+49,gamma-terpinene,spices,spices,True,7461,part_26_94459e2118b4d9.json
+50,disodium lauryl sulfosuccinate,foam,foam,True,10173122,part_26_94459e2118b4d9.json
+51,benzathine benzylpenicillin,penicillins,penicillins,True,25137901,part_26_94459e2118b4d9.json
+52,ammonium lauroyl sarcosinate,foam,foam,True,106358,part_26_94459e2118b4d9.json
+53,sodium lauroyl sarcosinate,foam,foam,True,23668817,part_52_5b81a02193ebd7.json
+54,guineensine,spices,spices,True,6442405,part_52_5b81a02193ebd7.json
+55,disodium lauriminodipropionate,foam,foam,True,19294,part_52_5b81a02193ebd7.json
+56,clometocillin,penicillins,penicillins,True,71807,part_52_5b81a02193ebd7.json
+57,mecillinam,penicillins,penicillins,True,36273,part_52_5b81a02193ebd7.json
+58,ammonium lauryl sulfate,foam,foam,True,16700,part_52_5b81a02193ebd7.json
+59,4-methyl-2-pentanol,foam,spices,False,7910,part_52_5b81a02193ebd7.json
+60,sulbenicillin,penicillins,penicillins,True,20055036,part_52_5b81a02193ebd7.json
+61,linalool,spices,spices,True,6549,part_52_5b81a02193ebd7.json
+62,dihydrojuneol,spices,unknown,False,91752514,
+63,piperacillin,penicillins,penicillins,True,43672,part_52_5b81a02193ebd7.json
+64,hetacillin,penicillins,penicillins,True,443387,part_52_5b81a02193ebd7.json
+65,limonene,spices,spices,True,22311,part_52_5b81a02193ebd7.json
+66,temocillin,penicillins,penicillins,True,171758,part_52_5b81a02193ebd7.json
+67,cinnamaldehyde,spices,spices,True,637511,part_52_5b81a02193ebd7.json
+68,safranal,spices,spices,True,61041,part_52_5b81a02193ebd7.json
+69,flucloxacillin,penicillins,penicillins,True,21319,part_52_5b81a02193ebd7.json
+70,piperine,spices,spices,True,638024,part_52_5b81a02193ebd7.json
+71,dea-myristyl sulfate,foam,foam,True,163073,part_52_5b81a02193ebd7.json
+72,p-cymene,spices,spices,True,7463,part_52_5b81a02193ebd7.json
+73,procaine benzylpenicillin,penicillins,penicillins,True,5903,part_52_5b81a02193ebd7.json
+74,sodium cetyl sulfate,foam,foam,True,23695542,part_52_5b81a02193ebd7.json
+75,sodium methyl 2-sulfolaurate,foam,foam,True,87064044,part_52_5b81a02193ebd7.json
+76,behenamine oxide,foam,foam,True,22481610,part_52_5b81a02193ebd7.json
+77,carindacillin,penicillins,penicillins,True,93184,part_52_5b81a02193ebd7.json
+78,eucalyptol,spices,spices,True,2758,part_52_5b81a02193ebd7.json
+79,disodium capryloamphodiacetate,foam,foam,True,109971,part_78_5066b7ac8fc5d1.json
+80,azlocillin,penicillins,penicillins,True,6479523,part_78_5066b7ac8fc5d1.json
+81,sodium decyl sulfate,foam,foam,True,23665771,part_78_5066b7ac8fc5d1.json
+82,dihydrocapsaicin,spices,spices,True,107982,part_78_5066b7ac8fc5d1.json
+83,disodium caproamphodiacetate,foam,foam,True,109976,part_78_5066b7ac8fc5d1.json
+84,sodium methyl palmitoyl taurate,foam,foam,True,517052,part_78_5066b7ac8fc5d1.json
+85,methyl eugenol,spices,spices,True,7127,part_78_5066b7ac8fc5d1.json
+86,capsaicin,spices,spices,True,1548943,part_78_5066b7ac8fc5d1.json
+87,alpha-terpinene,spices,spices,True,7462,part_78_5066b7ac8fc5d1.json
+88,6-gingerol,spices,spices,True,442793,part_78_5066b7ac8fc5d1.json
+89,sodium lauryl sulfate,foam,foam,True,3423265,part_78_5066b7ac8fc5d1.json
+90,bacampicillin,penicillins,penicillins,True,441397,part_78_5066b7ac8fc5d1.json
+91,benzylpenicillin,penicillins,penicillins,True,5904,part_78_5066b7ac8fc5d1.json
+92,copaene,spices,spices,True,12303902,part_78_5066b7ac8fc5d1.json
+93,sodium capryloamphopropionate,foam,foam,True,23668771,part_78_5066b7ac8fc5d1.json
+94,metampicillin,penicillins,penicillins,True,6713928,part_78_5066b7ac8fc5d1.json
+95,sodium methyl stearoyl taurate,foam,foam,True,23667652,part_78_5066b7ac8fc5d1.json
+96,myristicin,spices,spices,True,4276,part_78_5066b7ac8fc5d1.json
+97,caprylyl pyrrolidone,foam,foam,True,3033871,part_78_5066b7ac8fc5d1.json
+98,eugenol,spices,spices,True,3314,part_78_5066b7ac8fc5d1.json
+99,pivmecillinam,penicillins,penicillins,True,115163,part_78_5066b7ac8fc5d1.json
+100,talampicillin,penicillins,penicillins,True,71447,part_78_5066b7ac8fc5d1.json
+101,sodium methyl oleoyl taurate,foam,foam,True,23664721,part_78_5066b7ac8fc5d1.json
+102,cloxacillin,penicillins,penicillins,True,6098,part_78_5066b7ac8fc5d1.json

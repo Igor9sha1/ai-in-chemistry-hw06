@@ -1,0 +1,49 @@
+{
+ "at": "2026-12-04T21:13:41.841919+00:00",
+ "request": {
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.7,
+  "max_tokens": 5500,
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are preparing a small chemistry dataset for independent verification. Return only JSON."
+   },
+   {
+    "role": "user",
+    "content": "List 10 distinct, documented examples of individual compounds responsible for aroma, flavor or pungency of culinary spices. Only include substances with a defined molecular structure. Exclude commercial mixtures, indefinite polymers, invented analogues and duplicate salt forms. Return a JSON object with a molecules array. For each item give name (English common name), smiles (isomeric SMILES), formula (Hill formula for that exact structure), context (one English spice, antibiotic class or industry such as cosmetics or flotation), and why_in_topic (one short evidence claim). If unsure, return fewer items."
+   }
+  ]
+ },
+ "response": {
+  "model": "openai/gpt-oss-120b",
+  "usage": {
+   "prompt_tokens": 205,
+   "completion_tokens": 3168,
+   "total_tokens": 3373,
+   "prompt_tokens_details": {
+    "cached_tokens": 48,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2257,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   },
+   "cost_rub": 0.1149778947,
+   "cost": 0.1149778947
+  },
+  "choices": [
+   {
+    "index": 0,
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"molecules\": [\n    {\n      \"name\": \"Eugenol\",\n      \"smiles\": \"C=CCc1c(O)cc(cc1)OC\",\n      \"formula\": \"C10H12O2\",\n      \"context\": \"Clove (Syzygium aromaticum)\",\n      \"why_in_topic\": \"Eugenol provides the characteristic spicy, clove‑like aroma and is the main volatile responsible for its flavor.\"\n    },\n    {\n      \"name\": \"Cinnamaldehyde\",\n      \"smiles\": \"O=CC=CC1=CC=CC=C1\",\n      \"formula\": \"C9H8O\",\n      \"context\": \"Cinnamon (Cinnamomum verum)\",\n      \"why_in_topic\": \"Cinnamaldehyde imparts the sweet, warm, and slightly peppery aroma that defines cinnamon bark.\"\n    },\n    {\n      \"name\": \"Piperine\",\n      \"smiles\": \"O=C(/C=C/C=C/C=O)N1CCCCCC1\",\n      \"formula\": \"C17H19NO3\",\n      \"context\": \"Black pepper (Piper nigrum)\",\n      \"why_in_topic\": \"Piperine contributes the sharp pungency and lingering heat of black pepper.\"\n    },\n    {\n      \"name\": \"Capsaicin\",\n      \"smiles\": \"CCCCCCCCCC(=O)NCC(C)C1=CC=C(C=C1)O\",\n      \"formula\": \"C18H27NO3\",\n      \"context\": \"Chili pepper (Capsicum spp.)\",\n      \"why_in_topic\": \"Capsaicin activates TRPV1 receptors, creating the familiar burning sensation of hot chilies.\"\n    },\n    {\n      \"name\": \"Allicin\",\n      \"smiles\": \"C=CCS(=O)SCC=C\",\n      \"formula\": \"C6H10OS2\",\n      \"context\": \"Garlic (Allium sativum)\",\n      \"why_in_topic\": \"Allicin forms on crushing garlic and gives its sharp, pungent odor and flavor.\"\n    },\n    {\n      \"name\": \"Thymol\",\n      \"smiles\": \"CC(C)C1=CC=C(O)C=C1\",\n      \"formula\": \"C10H14O\",\n      \"context\": \"Thyme (Thymus vulgaris)\",\n      \"why_in_topic\": \"Thymol provides the warm, herbaceous, and slightly medicinal note of thyme essential oil.\"\n    },\n    {\n      \"name\": \"Vanillin\",\n      \"smiles\": \"COc1ccc(C=O)cc1O\",\n      \"formula\": \"C8H8O3\",\n      \"context\": \"Vanilla (Vanilla planifolia)\",\n      \"why_in_topic\": \"Vanillin is the primary aromatic component responsible for vanilla’s sweet, creamy scent.\"\n    },\n    {\n      \"name\": \"Myristicin\",\n      \"smiles\": \"COc1ccc2OCOc2c1C=CC\",\n      \"formula\": \"C11H12O3\",\n      \"context\": \"Nutmeg (Myristica fragrans)\",\n      \"why_in_topic\": \"Myristicin contributes the characteristic warm, spicy, and slightly sweet aroma of nutmeg.\"\n    },\n    {\n      \"name\": \"6‑Gingerol\",\n      \"smiles\": \"CC(C)CC1=CC(=C(C=C1)O)C(=O)CC(=O)C\",\n      \"formula\": \"C17H26O4\",\n      \"context\": \"Ginger (Zingiber officinale)\",\n      \"why_in_topic\": \"6‑Gingerol is the main pungent phenolic ketone giving fresh ginger its hot, peppery flavor.\"\n    },\n    {\n      \"name\": \"Linalool\",\n      \"smiles\": \"CC(C)C=CC=CC(C)O\",\n      \"formula\": \"C10H18O\",\n      \"context\": \"Coriander (Coriandrum sativum) and basil (Ocimum basilicum)\",\n      \"why_in_topic\": \"Linalool imparts a sweet, floral‑citrus aroma that is a key note in many herbaceous spices.\"\n    }\n  ]\n}"
+    }
+   }
+  ]
+ }
+}

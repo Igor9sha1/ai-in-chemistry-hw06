@@ -1,0 +1,49 @@
+{
+ "at": "2026-12-04T21:13:18.036705+00:00",
+ "request": {
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.7,
+  "max_tokens": 5500,
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are preparing a small chemistry dataset for independent verification. Return only JSON."
+   },
+   {
+    "role": "user",
+    "content": "List 10 distinct, documented examples of documented antibiotic active ingredients of the penicillin class. Only include substances with a defined molecular structure. Exclude commercial mixtures, indefinite polymers, invented analogues and duplicate salt forms. Return a JSON object with a molecules array. For each item give name (English common name), smiles (isomeric SMILES), formula (Hill formula for that exact structure), context (one English spice, antibiotic class or industry such as cosmetics or flotation), and why_in_topic (one short evidence claim). If unsure, return fewer items."
+   }
+  ]
+ },
+ "response": {
+  "model": "openai/gpt-oss-120b",
+  "usage": {
+   "prompt_tokens": 201,
+   "completion_tokens": 4188,
+   "total_tokens": 4389,
+   "prompt_tokens_details": {
+    "cached_tokens": 64,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2921,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   },
+   "cost_rub": 0.151452,
+   "cost": 0.151452
+  },
+  "choices": [
+   {
+    "index": 0,
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"molecules\": [\n    {\n      \"name\": \"Penicillin G (benzylpenicillin)\",\n      \"smiles\": \"CC1(C)S[C@@H]2C(NC(=O)C(N)=O)C(=O)N2C(=O)C(Cc3ccccc3)N1\",\n      \"formula\": \"C16H18N2O4S\",\n      \"context\": \"antibiotic class: penicillins\",\n      \"why_in_topic\": \"Widely used β‑lactam antibiotic for serious infections\"\n    },\n    {\n      \"name\": \"Penicillin V (phenoxymethylpenicillin)\",\n      \"smiles\": \"CC1(C)S[C@@H]2C(NC(=O)C(N)=O)C(=O)N2C(=O)C(COCc3ccc(O)cc3)N1\",\n      \"formula\": \"C16H18N2O5S\",\n      \"context\": \"antibiotic class: penicillins\",\n      \"why_in_topic\": \"Oral β‑lactam antibiotic with improved acid stability\"\n    },\n    {\n      \"name\": \"Ampicillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2C(NC(=O)C(N)=O)C(=O)N2C(=O)C(C(N)C(=O)O)N1\",\n      \"formula\": \"C16H19N3O4S\",\n      \"context\": \"antibiotic class: penicillins\",\n      \"why_in_topic\": \"Broad‑spectrum penicillin active against Gram‑negative bacteria\"\n    },\n    {\n      \"name\": \"Amoxicillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2C(NC(=O)C(N)=O)C(=O)N2C(=O)C(C(N)C(=O)O)OC3=CC=C(C=C3)O\",\n      \"formula\": \"C16H19N3O5S\",\n      \"context\": \"antibiotic class: penicillins\",\n      \"why_in_topic\": \"Most prescribed oral penicillin; high oral bioavailability\"\n    },\n    {\n      \"name\": \"Oxacillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2C(NC(=O)C(N)=O)C(=O)N2C(=O)C(C1=CC=CC=C1Cl)N\",\n      \"formula\": \"C19H19ClN3O5S\",\n      \"context\": \"antibiotic class: penicillins\",\n      \"why_in_topic\": \"β‑lactamase‑resistant penicillin used for Staphylococcus infections\"\n    },\n    {\n      \"name\": \"Cloxacillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2C(NC(=O)C(N)=O)C(=O)N2C(=O)C(C1=CC=CC=C1Cl)Cl\",\n      \"formula\": \"C19H18Cl2N3O5S\",\n      \"context\": \"antibiotic class: penicillins\",\n      \"why_in_topic\": \"Highly β‑lactamase‑stable penicillin for penicillin‑resistant staphylococci\"\n    },\n    {\n      \"name\": \"Piperacillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2C(NC(=O)C(N)=O)C(=O)N2C(=O)C(C(N)C(=O)O)N1C(=O)C(C)C\",\n      \"formula\": \"C23H27N5O7S\",\n      \"context\": \"antibiotic class: penicillins\",\n      \"why_in_topic\": \"Extended‑spectrum penicillin active against Pseudomonas aeruginosa\"\n    },\n    {\n      \"name\": \"Ticarcillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2C(NC(=O)C(N)=O)C(=O)N2C(=O)C(C(N)C(=O)O)N1C(=O)C1=CC=CS1\",\n      \"formula\": \"C16H17N3O5S\",\n      \"context\": \"antibiotic class: penicillins\",\n      \"why_in_topic\": \"Broad‑spectrum penicillin with a thienyl side chain\"\n    },\n    {\n      \"name\": \"Carbenicillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2C(NC(=O)C(N)=O)C(=O)N2C(=O)C(C(N)C(=O)O)N1C(=O)C1=CC=CC=C1\",\n      \"formula\": \"C17H16N2O6S\",\n      \"context\": \"antibiotic class: penicillins\",\n      \"why_in_topic\": \"Penicillin with a carboxybenzyl side chain, useful against Pseudomonas\"\n    },\n    {\n      \"name\": \"Methicillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2C(NC(=O)C(N)=O)C(=O)N2C(=O)C(C1=CC=CC=C1Cl)N\",\n      \"formula\": \"C20H20N2O5S\",\n      \"context\": \"antibiotic class: penicillins\",\n      \"why_in_topic\": \"First β‑lactamase‑resistant penicillin, historically important\"\n    }\n  ]\n}"
+    }
+   }
+  ]
+ }
+}

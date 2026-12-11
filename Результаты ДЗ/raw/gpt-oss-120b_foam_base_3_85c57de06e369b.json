@@ -1,0 +1,49 @@
+{
+ "at": "2026-12-04T21:15:48.481828+00:00",
+ "request": {
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.7,
+  "max_tokens": 5500,
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are preparing a small chemistry dataset for independent verification. Return only JSON."
+   },
+   {
+    "role": "user",
+    "content": "List 10 distinct, documented examples of individual chemical substances documented as foam-forming agents in industry. Only include substances with a defined molecular structure. Exclude commercial mixtures, indefinite polymers, invented analogues and duplicate salt forms. Return a JSON object with a molecules array. For each item give name (English common name), smiles (isomeric SMILES), formula (Hill formula for that exact structure), context (one English spice, antibiotic class or industry such as cosmetics or flotation), and why_in_topic (one short evidence claim). If unsure, return fewer items."
+   }
+  ]
+ },
+ "response": {
+  "model": "openai/gpt-oss-120b",
+  "usage": {
+   "prompt_tokens": 203,
+   "completion_tokens": 3927,
+   "total_tokens": 4130,
+   "prompt_tokens_details": {
+    "cached_tokens": 48,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 3000,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   },
+   "cost_rub": 0.1421265263,
+   "cost": 0.1421265263
+  },
+  "choices": [
+   {
+    "index": 0,
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"molecules\": [\n    {\n      \"name\": \"Dodecyl sulfate (lauryl sulfate) acid\",\n      \"smiles\": \"CCCCCCCCCCCCS(=O)(=O)O\",\n      \"formula\": \"C12H26O4S\",\n      \"context\": \"cosmetics (shampoo)\",\n      \"why_in_topic\": \"primary anionic surfactant that generates stable, abundant foam in shampoos\"\n    },\n    {\n      \"name\": \"Cocamidopropyl betaine\",\n      \"smiles\": \"CCCCCCCCCCCCN(CC(=O)O)C(=O)O\",\n      \"formula\": \"C19H38N2O3\",\n      \"context\": \"cosmetics (personal‑care cleanser)\",\n      \"why_in_topic\": \"zwitterionic surfactant widely used for its rich, creamy foam in body washes\"\n    },\n    {\n      \"name\": \"Perfluorooctanesulfonic acid (PFOS)\",\n      \"smiles\": \"O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F\",\n      \"formula\": \"C8F17O3S\",\n      \"context\": \"fire‑fighting (aqueous film‑forming foam)\",\n      \"why_in_topic\": \"fluorinated surfactant that lowers surface tension to produce long‑lasting fire‑suppressing foam\"\n    },\n    {\n      \"name\": \"Methyl isobutyl carbinol (MIBC)\",\n      \"smiles\": \"CC(C)CCCO\",\n      \"formula\": \"C6H14O\",\n      \"context\": \"mineral processing (frother)\",\n      \"why_in_topic\": \"low‑viscosity frother that stabilises fine bubbles in mineral flotation circuits\"\n    },\n    {\n      \"name\": \"Sodium cocoyl isethionate\",\n      \"smiles\": \"CCCCCCCCCCCCCC(=O)S(=O)(=O)[O-]\",\n      \"formula\": \"C14H27NaO3S\",\n      \"context\": \"cosmetics (mild shampoo)\",\n      \"why_in_topic\": \"gentle anionic surfactant that creates a dense, silky foam with low irritation\"\n    },\n    {\n      \"name\": \"Lauryl glucoside\",\n      \"smiles\": \"CCCCCCCCCCCCOC1C(O)C(O)C(O)C(O)C1O\",\n      \"formula\": \"C18H36O6\",\n      \"context\": \"cosmetics (mild detergent)\",\n      \"why_in_topic\": \"non‑ionic alkyl‑glycoside that produces pleasant foam while being skin‑friendly\"\n    },\n    {\n      \"name\": \"2‑Butoxyethanol\",\n      \"smiles\": \"CCCCOCCO\",\n      \"formula\": \"C6H14O2\",\n      \"context\": \"metal extraction (frother)\",\n      \"why_in_topic\": \"hydrophilic‑hydrophobic ether that acts as an effective frother in copper flotation\"\n    },\n    {\n      \"name\": \"Dodecylamine (laurylamine)\",\n      \"smiles\": \"CCCCCCCCCCCCN\",\n      \"formula\": \"C12H27N\",\n      \"context\": \"mineral flotation (collector/foam agent)\",\n      \"why_in_topic\": \"primary amine that adsorbs on mineral surfaces and helps generate foam for ore recovery\"\n    },\n    {\n      \"name\": \"Sodium stearate\",\n      \"smiles\": \"CCCCCCCCCCCCCCCCCC(=O)[O-]\",\n      \"formula\": \"C18H35NaO2\",\n      \"context\": \"household cleaning (soap)\",\n      \"why_in_topic\": \"classic fatty‑acid salt that produces abundant foam in hand‑washing soaps\"\n    },\n    {\n      \"name\": \"Sodium cocoyl sarcosinate\",\n      \"smiles\": \"CCCCCCCCCCCCCC(=O)NS(=O)(=O)[O-]\",\n      \"formula\": \"C14H26NaNO3S\",\n      \"context\": \"cosmetics (hair‑care cleanser)\",\n      \"why_in_topic\": \"mild surfactant that yields a light, airy foam suitable for sensitive scalp formulations\"\n    }\n  ]\n}"
+    }
+   }
+  ]
+ }
+}

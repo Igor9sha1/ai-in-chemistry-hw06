@@ -1,0 +1,49 @@
+{
+ "at": "2026-12-04T21:11:55.848013+00:00",
+ "request": {
+  "model": "qwen/qwen3.5-9b",
+  "temperature": 0.7,
+  "max_tokens": 5500,
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are preparing a small chemistry dataset for independent verification. Return only JSON."
+   },
+   {
+    "role": "user",
+    "content": "List 10 distinct, documented examples of documented antibiotic active ingredients of the penicillin class. Only include substances with a defined molecular structure. Exclude commercial mixtures, indefinite polymers, invented analogues and duplicate salt forms. Return a JSON object with a molecules array. For each item give name (English common name), smiles (isomeric SMILES), formula (Hill formula for that exact structure), context (one English spice, antibiotic class or industry such as cosmetics or flotation), and why_in_topic (one short evidence claim). If unsure, return fewer items."
+   }
+  ]
+ },
+ "response": {
+  "model": "qwen/qwen3.5-9b",
+  "usage": {
+   "prompt_tokens": 146,
+   "completion_tokens": 5500,
+   "total_tokens": 5646,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 5500,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   },
+   "cost_rub": 0.1177873684,
+   "cost": 0.1177873684
+  },
+  "choices": [
+   {
+    "index": 0,
+    "finish_reason": "length",
+    "message": {
+     "role": "assistant",
+     "content": null
+    }
+   }
+  ]
+ }
+}

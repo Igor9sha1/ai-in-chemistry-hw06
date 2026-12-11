@@ -1,0 +1,49 @@
+{
+ "at": "2026-12-04T21:14:24.908293+00:00",
+ "request": {
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.7,
+  "max_tokens": 5500,
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are preparing a small chemistry dataset for independent verification. Return only JSON."
+   },
+   {
+    "role": "user",
+    "content": "List 10 distinct, documented examples of individual compounds responsible for aroma, flavor or pungency of culinary spices. Only include substances with a defined molecular structure. Exclude commercial mixtures, indefinite polymers, invented analogues and duplicate salt forms. Return a JSON object with a molecules array. For each item give name (English common name), smiles (isomeric SMILES), formula (Hill formula for that exact structure), context (one English spice, antibiotic class or industry such as cosmetics or flotation), and why_in_topic (one short evidence claim). If unsure, return fewer items."
+   }
+  ]
+ },
+ "response": {
+  "model": "openai/gpt-oss-120b",
+  "usage": {
+   "prompt_tokens": 209,
+   "completion_tokens": 3276,
+   "total_tokens": 3485,
+   "prompt_tokens_details": {
+    "cached_tokens": 64,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   },
+   "cost_rub": 0.1188743158,
+   "cost": 0.1188743158
+  },
+  "choices": [
+   {
+    "index": 0,
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"molecules\": [\n    {\n      \"name\": \"Cinnamaldehyde\",\n      \"smiles\": \"O=CC=CC1=CC=CC=C1\",\n      \"formula\": \"C9H8O\",\n      \"context\": \"Cinnamon (Cinnamomum verum) bark\",\n      \"why_in_topic\": \"Primary aroma constituent giving cinnamon its sweet‑spicy scent\"\n    },\n    {\n      \"name\": \"Eugenol\",\n      \"smiles\": \"COc1ccc(CC=C)cc1O\",\n      \"formula\": \"C10H12O2\",\n      \"context\": \"Clove (Syzygium aromaticum)\",\n      \"why_in_topic\": \"Major phenolic component responsible for clove’s warm, spicy aroma\"\n    },\n    {\n      \"name\": \"Piperine\",\n      \"smiles\": \"C=CC1=CC=CC=C1C=CC(=O)N2CCCC2\",\n      \"formula\": \"C17H19NO3\",\n      \"context\": \"Black pepper (Piper nigrum) seeds\",\n      \"why_in_topic\": \"Key alkaloid that imparts pepper’s pungent bite\"\n    },\n    {\n      \"name\": \"Capsaicin\",\n      \"smiles\": \"CCCCCCCC=CC(=O)NCC1=CC(=C(C=C1)O)OC\",\n      \"formula\": \"C18H27NO3\",\n      \"context\": \"Chili pepper (Capsicum spp.) fruits\",\n      \"why_in_topic\": \"Principal capsaicinoid producing the burning sensation of hot chilies\"\n    },\n    {\n      \"name\": \"Vanillin\",\n      \"smiles\": \"COc1ccc(C=O)cc1O\",\n      \"formula\": \"C8H8O3\",\n      \"context\": \"Vanilla (Vanilla planifolia) beans\",\n      \"why_in_topic\": \"Dominant flavor molecule giving vanilla its sweet, creamy note\"\n    },\n    {\n      \"name\": \"Anethole\",\n      \"smiles\": \"COc1ccc(C=C)cc1\",\n      \"formula\": \"C10H12O\",\n      \"context\": \"Anise (Pimpinella anisum) seeds\",\n      \"why_in_topic\": \"Main aromatic constituent responsible for anise’s licorice‑like flavor\"\n    },\n    {\n      \"name\": \"Thymoquinone\",\n      \"smiles\": \"CC1=CC(=O)C(C)C(=O)C1\",\n      \"formula\": \"C10H12O2\",\n      \"context\": \"Black seed (Nigella sativa) oil\",\n      \"why_in_topic\": \"Characteristic quinone that contributes the pungent, slightly bitter aroma of black seed\"\n    },\n    {\n      \"name\": \"Myristicin\",\n      \"smiles\": \"COc1ccc2c(c1)OCO2CC=C\",\n      \"formula\": \"C11H12O3\",\n      \"context\": \"Nutmeg (Myristica fragrans) seed\",\n      \"why_in_topic\": \"Prominent phenylpropene giving nutmeg its warm, spicy aroma\"\n    },\n    {\n      \"name\": \"Safrole\",\n      \"smiles\": \"COc1ccc2c(c1)OCO2C=CC\",\n      \"formula\": \"C10H10O2\",\n      \"context\": \"Sassafras (Sassafras albidum) bark\",\n      \"why_in_topic\": \"Major volatile oil component responsible for sassafras’s sweet, root‑like scent\"\n    },\n    {\n      \"name\": \"6‑Gingerol\",\n      \"smiles\": \"CCCCCC(=O)CC1=CC(=C(C=C1)O)OC\",\n      \"formula\": \"C17H26O4\",\n      \"context\": \"Ginger (Zingiber officinale) rhizome\",\n      \"why_in_topic\": \"Key phenolic ketone that gives fresh ginger its pungent, spicy flavor\"\n    }\n  ]\n}"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+﻿model,topic,variant,batches,complete,requested,extracted,valid,unique,confirmed,confirmed_unique,mismatch,unresolved,contexts,coverage_pct,validity_pct,uniqueness_pct,verified_yield_pct
+qwen/qwen3.5-9b,penicillins,base,3,True,30,10,10,8,0,0,10,0,,33.3,100.0,80.0,0.0
+qwen/qwen3.5-9b,spices,base,3,True,30,0,0,0,0,0,0,0,0.0,0.0,,,0.0
+qwen/qwen3.5-9b,foam,base,3,True,30,0,0,0,0,0,0,0,,0.0,,,0.0
+openai/gpt-oss-120b,penicillins,base,3,True,30,26,21,18,0,0,26,0,,86.7,80.8,85.7,0.0
+openai/gpt-oss-120b,spices,base,3,True,30,30,28,25,2,2,24,4,2.0,100.0,93.3,89.3,6.7
+openai/gpt-oss-120b,foam,base,3,True,30,30,30,27,0,0,23,7,,100.0,100.0,90.0,0.0
+qwen/qwen3.5-9b,spices,diverse,3,True,30,20,19,19,0,0,20,0,0.0,66.7,95.0,100.0,0.0
+qwen/qwen3.5-9b,penicillins,supplement,1,True,10,0,0,0,0,0,0,0,,0.0,,,0.0
+openai/gpt-oss-120b,penicillins,supplement,1,True,10,10,10,8,0,0,10,0,,100.0,100.0,80.0,0.0
+qwen/qwen3.5-9b,spices,supplement,1,True,10,0,0,0,0,0,0,0,0.0,0.0,,,0.0
+openai/gpt-oss-120b,spices,supplement,1,True,10,10,10,10,2,2,7,1,2.0,100.0,100.0,100.0,20.0
+qwen/qwen3.5-9b,foam,supplement,1,True,10,0,0,0,0,0,0,0,,0.0,,,0.0
+openai/gpt-oss-120b,foam,supplement,1,True,10,10,10,10,3,3,5,2,,100.0,100.0,100.0,30.0
+qwen/qwen3.5-9b,spices,short_reasoning,1,True,10,0,0,0,0,0,0,0,0.0,0.0,,,0.0
+qwen/qwen3.5-9b,foam,short_reasoning,1,True,10,10,9,8,0,0,9,1,,100.0,90.0,88.9,0.0

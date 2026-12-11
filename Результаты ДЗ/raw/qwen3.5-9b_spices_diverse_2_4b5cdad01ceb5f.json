@@ -1,0 +1,49 @@
+{
+ "at": "2026-12-04T21:16:05.673671+00:00",
+ "request": {
+  "model": "qwen/qwen3.5-9b",
+  "temperature": 0.7,
+  "max_tokens": 5500,
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are preparing a small chemistry dataset for independent verification. Return only JSON."
+   },
+   {
+    "role": "user",
+    "content": "List 10 distinct, documented examples of individual compounds responsible for aroma, flavor or pungency of culinary spices. Only include substances with a defined molecular structure. Exclude commercial mixtures, indefinite polymers, invented analogues and duplicate salt forms. Return a JSON object with a molecules array. For each item give name (English common name), smiles (isomeric SMILES), formula (Hill formula for that exact structure), context (one English spice, antibiotic class or industry such as cosmetics or flotation), and why_in_topic (one short evidence claim). If unsure, return fewer items. Spread the examples across as many different culinary spices as possible."
+   }
+  ]
+ },
+ "response": {
+  "model": "qwen/qwen3.5-9b",
+  "usage": {
+   "prompt_tokens": 163,
+   "completion_tokens": 938,
+   "total_tokens": 1101,
+   "prompt_tokens_details": {
+    "cached_tokens": 128,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   },
+   "cost_rub": 0.0219778947,
+   "cost": 0.0219778947
+  },
+  "choices": [
+   {
+    "index": 0,
+    "finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"molecules\": [\n    {\n      \"name\": \"Capsaicin\",\n      \"smiles\": \"CN(C)C(=O)CC1=C(O)C=CC2=C1C(=O)N(CC2)C\",\n      \"formula\": \"C18H27NO3\",\n      \"context\": \"Chili pepper (Capsicum)\",\n      \"why_in_topic\": \"Primary active compound responsible for pungency in hot peppers.\"\n    },\n    {\n      \"name\": \"Eugenol\",\n      \"smiles\": \"COc1cc(ccc1O)C(=O)C\",\n      \"formula\": \"C10H12O2\",\n      \"context\": \"Clove (Syzygium aromaticum)\",\n      \"why_in_topic\": \"Major constituent providing the characteristic spicy, clove-like aroma and flavor.\"\n    },\n    {\n      \"name\": \"Cinnamaldehyde\",\n      \"smiles\": \"O=Cc1ccccc1C=CC\",\n      \"formula\": \"C9H8O\",\n      \"context\": \"Cinnamon (Cinnamomum verum)\",\n      \"why_in_topic\": \"Responsible for the distinctive sweet, woody odor and taste of cinnamon bark oil.\"\n    },\n    {\n      \"name\": \"Carvone\",\n      \"smiles\": \"O=C1CCC(C)C1C\",\n      \"formula\": \"C10H14O\",\n      \"context\": \"Caraway (Carum carvi)\",\n      \"why_in_topic\": \"(R)-Carvone isomer provides the specific licorice-like aroma of caraway seeds.\"\n    },\n    {\n      \"name\": \"Menthol\",\n      \"smiles\": \"OC1C[C@@H](CC(C)C1)C\",\n      \"formula\": \"C10H20O\",\n      \"context\": \"Peppermint (Mentha piperita)\",\n      \"why_in_topic\": \"Provides the cooling sensation and characteristic minty aroma found in peppermint oil.\"\n    },\n    {\n      \"name\": \"Anethole\",\n      \"smiles\": \"COc1cccc(C=Cc2ccccc2)c1\",\n      \"formula\": \"C10H12O\",\n      \"context\": \"Fennel (Foeniculum vulgare)\",\n      \"why_in_topic\": \"Main component giving fennel seeds their sweet, anise-like flavor and smell.\"\n    },\n    {\n      \"name\": \"Safrole\",\n      \"smiles\": \"O=C1CCc2c(O)cccc2C1\",\n      \"formula\": \"C10H10O3\",\n      \"context\": \"Sassafras (Sassafras albidum)\",\n      \"why_in_topic\": \"Key volatile oil component responsible for the root beer-like scent of sassafras bark.\"\n    },\n    {\n      \"name\": \"Thymol\",\n      \"smiles\": \"Cc1cc(c(c(c1)O)C(=O)C)C\",\n      \"formula\": \"C10H14O2\",\n      \"context\": \"Thyme (Thymus vulgaris)\",\n      \"why_in_topic\": \"Dominant phenolic compound defining the strong, medicinal aroma of thyme leaves.\"\n    },\n    {\n      \"name\": \"Zingiberene\",\n      \"smiles\": \"CC1=CCC(CC2C1)CC(C)(C)C2\",\n      \"formula\": \"C15H24\",\n      \"context\": \"Ginger (Zingiber officinale)\",\n      \"why_in_topic\": \"Major sesquiterpene hydrocarbon contributing significantly to the fresh ginger aroma.\"\n    },\n    {\n      \"name\": \"Allicin\",\n      \"smiles\": \"CSCCC(SCC)CSCC\",\n      \"formula\": \"C6H10OS2\",\n      \"context\": \"Garlic (Allium sativum)\",\n      \"why_in_topic\": \"Transient sulfide formed upon crushing that causes the sharp, pungent odor of garlic.\"\n    }\n  ]\n}"
+    }
+   }
+  ]
+ }
+}
